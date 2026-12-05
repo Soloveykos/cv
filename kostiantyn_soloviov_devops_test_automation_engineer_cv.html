@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kostiantyn Soloviov — DevOps &amp; Test Automation Engineer</title>
+  <meta name="description" content="Kostiantyn Soloviov — DevOps &amp; Test Automation Engineer with 15+ years of experience in CI/CD pipelines, AWS/Azure cloud, Terraform, Docker/Kubernetes, and end-to-end test automation." />
+
+  <!-- OpenGraph Metadata for LinkedIn, Telegram & Social Previews -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Kostiantyn Soloviov — DevOps &amp; Test Automation Engineer (15+ Yrs)" />
+  <meta property="og:description" content="Reliable CI/CD pipelines, AWS &amp; Azure infrastructure, Infrastructure as Code, and test automation reducing regression cycles by 78%." />
+  <meta property="og:url" content="https://kostyasolovyov.github.io/" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Kostiantyn Soloviov — DevOps &amp; Test Automation Engineer" />
+  <meta name="twitter:description" content="15+ years automating release pipelines, cloud environments, and QA test suites." />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            surface: {
+              canvas: '#0c0e12',
+              card: '#13171e',
+              raised: '#191e28'
+            },
+            accent: {
+              gold: '#d4a024',
+              amber: '#e5b53a',
+              cyan: '#56b6c2'
+            },
+            ink: {
+              primary: '#f1f3f6',
+              secondary: '#a8b2c1',
+              muted: '#737d8c'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            mono: ['JetBrains Mono', 'ui-monospace', 'SFMono-Regular', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #0c0e12;
+      color: #f1f3f6;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-image:
+        radial-gradient(circle at 50% -10%, rgba(212, 160, 36, 0.08), transparent 48%),
+        linear-gradient(to right, rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+      background-size: 100% 100%, 40px 40px, 40px 40px;
+    }
+
+    /* Subtle architectural top accent line for primary cards */
+    .exec-panel {
+      background-color: rgba(19, 23, 30, 0.94);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+    }
+
+    .exec-panel-accent {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .exec-panel-accent::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, rgba(212, 160, 36, 0.85), rgba(86, 182, 194, 0.45), transparent);
+    }
+
+    /* Clean Executive Print Stylesheet for Save as PDF / Browser Print */
+    @media print {
+      @page {
+        size: A4 portrait;
+        margin: 14mm 14mm;
+      }
+
+      body {
+        background: #ffffff !important;
+        background-image: none !important;
+        color: #111827 !important;
+        font-size: 10.5pt;
+        line-height: 1.45;
+      }
+
+      .no-print {
+        display: none !important;
+      }
+
+      .exec-panel,
+      .exec-panel-accent {
+        background: #ffffff !important;
+        border: 1px solid #d1d5db !important;
+        box-shadow: none !important;
+        color: #111827 !important;
+        break-inside: avoid;
+      }
+
+      .exec-panel-accent::before {
+        display: none;
+      }
+
+      .print-heading {
+        color: #111827 !important;
+      }
+
+      .print-muted {
+        color: #4b5563 !important;
+      }
+
+      .print-badge {
+        background: #f3f4f6 !important;
+        color: #111827 !important;
+        border-color: #d1d5db !important;
+      }
+
+      a {
+        color: #111827 !important;
+        text-decoration: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen antialiased selection:bg-accent-gold/30 selection:text-ink-primary">
+
+  <!-- Non-intrusive Status Notification -->
+  <div id="toastBanner" role="status" aria-live="polite" class="no-print fixed bottom-5 right-5 z-50 hidden opacity-0 translate-y-2 transition-all duration-200">
+    <div class="bg-surface-raised border border-accent-gold/60 text-ink-primary px-4 py-2.5 rounded-lg shadow-xl flex items-center gap-2.5 text-xs font-mono">
+      <span class="w-2 h-2 rounded-full bg-accent-gold"></span>
+      <span id="toastText">Copied to clipboard</span>
+    </div>
+  </div>
+
+  <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 space-y-6">
+
+    <!-- TOP NAVIGATION / QUICK JUMP BAR -->
+    <nav aria-label="Primary sections" class="no-print flex flex-wrap items-center justify-between gap-3 text-xs font-mono text-ink-secondary pb-1">
+      <div class="flex items-center gap-2">
+        <span class="w-2 h-2 rounded-full bg-accent-gold"></span>
+        <span class="uppercase tracking-wider text-ink-primary font-medium">Kostiantyn Soloviov</span>
+        <span class="text-ink-muted">//</span>
+        <span class="text-ink-muted">CV &amp; Engineering Profile</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="#impact" class="hover:text-accent-amber transition-colors">Impact</a>
+        <a href="#capabilities" class="hover:text-accent-amber transition-colors">Capabilities</a>
+        <a href="#experience" class="hover:text-accent-amber transition-colors">Experience</a>
+      </div>
+    </nav>
+
+    <!-- 1. TOP HEADER / HERO -->
+    <header class="exec-panel exec-panel-accent rounded-xl p-6 sm:p-8">
+      <div class="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-6">
+        <div class="space-y-3 max-w-2xl">
+          <div class="inline-flex items-center gap-2 px-2.5 py-1 rounded-md bg-surface-raised border border-accent-gold/30 text-[11px] font-mono uppercase tracking-wider text-accent-amber print-badge">
+            <span>DevOps &amp; Quality Engineering</span>
+            <span class="text-ink-muted">•</span>
+            <span class="text-accent-cyan">15+ Years Experience</span>
+          </div>
+
+          <h1 class="text-3xl sm:text-4xl font-bold tracking-tight text-ink-primary print-heading">
+            Kostiantyn Soloviov
+          </h1>
+
+          <p class="text-base sm:text-lg font-medium text-accent-amber print-heading">
+            DevOps &amp; Test Automation Engineer
+          </p>
+
+          <p class="text-sm sm:text-base text-ink-secondary leading-relaxed print-muted">
+            Transitioning veteran Test Automation Engineer (15+ years) into DevOps &amp; Infrastructure Engineering—building reliable CI/CD pipelines, cloud deployments (AWS, Azure), Infrastructure as Code, and test automation frameworks that cut release cycle times.
+          </p>
+
+          <div class="pt-1 flex flex-wrap items-center gap-x-4 gap-y-1.5 text-xs font-mono text-ink-secondary print-muted">
+            <span>kostya.solovyov@gmail.com</span>
+            <span class="text-ink-muted">•</span>
+            <span>Ukraine (Remote / Hybrid / Relocation-Ready)</span>
+          </div>
+        </div>
+
+        <!-- Primary Action Controls -->
+        <div class="no-print flex flex-col sm:flex-row lg:flex-col items-stretch sm:items-center lg:items-stretch gap-2.5 shrink-0 lg:w-56">
+          <!--
+            GITHUB PAGES PDF SETUP:
+            1) Clicking "Download CV (PDF)" opens the clean print/Save-as-PDF layout automatically.
+            2) Optional: If you place a static file named `Kostiantyn_Soloviov_CV.pdf` in the same repo folder
+               as `index.html`, you can unhide or point the static PDF link below directly to `./Kostiantyn_Soloviov_CV.pdf`.
+          -->
+          <button id="downloadPdfBtn" type="button" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-accent-gold hover:bg-accent-amber text-surface-canvas font-semibold text-sm transition-colors cursor-pointer">
+            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+            </svg>
+            <span>Download CV (PDF)</span>
+          </button>
+
+          <a href="./Kostiantyn_Soloviov_CV.pdf" download class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-lg bg-surface-raised hover:bg-white/[0.06] text-ink-secondary hover:text-ink-primary border border-white/10 text-xs font-mono transition-colors" title="Direct download if Kostiantyn_Soloviov_CV.pdf is placed in repo root">
+            <span>Static PDF File (.pdf)</span>
+          </a>
+
+          <div class="grid grid-cols-2 lg:grid-cols-2 gap-2">
+            <button id="copyEmailBtn" type="button" class="inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-lg bg-surface-raised hover:bg-white/[0.06] text-ink-primary border border-white/10 text-xs font-medium transition-colors cursor-pointer">
+              <svg class="w-3.5 h-3.5 text-accent-gold shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" />
+                <path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1" />
+              </svg>
+              <span>Copy Email</span>
+            </button>
+
+            <a href="https://www.linkedin.com/in/kostiantyn-soloviov-b7005535/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-lg bg-surface-raised hover:bg-white/[0.06] text-ink-primary border border-white/10 text-xs font-medium transition-colors">
+              <svg class="w-3.5 h-3.5 text-accent-cyan shrink-0" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- 2. KEY IMPACT METRICS STRIP (4 KPI CARDS) -->
+    <section id="impact" aria-label="Key Engineering Impact" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <div class="exec-panel rounded-xl p-5 space-y-1">
+        <div class="text-[11px] font-mono uppercase tracking-wider text-accent-cyan print-muted">Experience</div>
+        <div class="text-2xl sm:text-3xl font-bold text-ink-primary print-heading">15+ Years</div>
+        <div class="text-xs sm:text-sm text-ink-secondary print-muted">Commercial IT &amp; QA Automation</div>
+      </div>
+
+      <div class="exec-panel rounded-xl p-5 space-y-1">
+        <div class="text-[11px] font-mono uppercase tracking-wider text-accent-amber print-muted">Release Speed</div>
+        <div class="text-2xl sm:text-3xl font-bold text-accent-amber print-heading">-78% Regression Cycle</div>
+        <div class="text-xs sm:text-sm text-ink-secondary print-muted">Cut from 2 weeks to 3 days</div>
+      </div>
+
+      <div class="exec-panel rounded-xl p-5 space-y-1">
+        <div class="text-[11px] font-mono uppercase tracking-wider text-accent-amber print-muted">Operational Reporting</div>
+        <div class="text-2xl sm:text-3xl font-bold text-accent-amber print-heading">-78% Daily Reporting</div>
+        <div class="text-xs sm:text-sm text-ink-secondary print-muted">Cut from 1.5h to 20m via automation</div>
+      </div>
+
+      <div class="exec-panel rounded-xl p-5 space-y-1">
+        <div class="text-[11px] font-mono uppercase tracking-wider text-accent-cyan print-muted">Infrastructure</div>
+        <div class="text-2xl sm:text-3xl font-bold text-ink-primary print-heading">20+ Virtual Machines</div>
+        <div class="text-xs sm:text-sm text-ink-secondary print-muted">Managed server &amp; env provisioning</div>
+      </div>
+    </section>
+
+    <!-- 3. CORE ENGINEERING CAPABILITIES -->
+    <section id="capabilities" aria-label="Core Engineering Capabilities" class="space-y-4">
+      <div class="flex items-baseline justify-between border-b border-white/10 pb-2">
+        <h2 class="text-lg sm:text-xl font-semibold tracking-tight text-ink-primary print-heading">
+          Core Engineering Capabilities
+        </h2>
+        <span class="text-xs font-mono text-ink-muted">Production &amp; Delivery Stack</span>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <!-- Capability 1: CI/CD & Cloud Infrastructure -->
+        <article class="exec-panel rounded-xl p-5 flex flex-col justify-between space-y-4">
+          <div class="space-y-2.5">
+            <div class="flex items-center justify-between">
+              <h3 class="text-base font-semibold text-ink-primary print-heading">CI/CD &amp; Cloud Infrastructure</h3>
+              <span class="text-[11px] font-mono text-accent-gold">DevOps</span>
+            </div>
+            <p class="text-xs sm:text-sm text-ink-secondary leading-relaxed print-muted">
+              Automated build, test, and deployment pipelines alongside repeatable infrastructure provisioning across DEV, QA, and PROD environments.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-1.5 pt-1">
+            <span class="px-2 py-0.5 rounded bg-surface-raised border border-white/10 text-[11px] font-mono text-ink-secondary print-badge">Azure DevOps</span>
+            <span class="px-2 py-0.5 rounded bg-surface-raised border border-white/10 text-[11px] font-mono text-ink-secondary print-badge">GitHub Actions</span>
+            <span class="px-2 py-0.5 rounded bg-surface-raised border border-white/10 text-[11px] font-mono text-ink-secondary print-badge">Jenkins</span>
+            <span class="px-2 py-0.5 rounded bg-surface-raised border border-white/10 text-[11px] font-mono text-ink-secondary print-badge">AWS</span>
+            <span class="px-2 py-0.5 rounded bg-surface-raised border border-white/10 text-[11px] font-mono text-ink-secondary print-badge">Azure</span>
+            <span class="px-2 py-0.5 rounded bg-surface-raised border border-white/10 text-[11px] font-mono text-ink-secondary print-badge">Terraform</span>
+            <span class="px-2 py-0.5 rounded bg-surface-raised border border-white/10 text-[11px] font-mono text-ink-secondary print-badge">Ansible</span>
+            <span class="px-2 py-0.5 rounded bg-surface-raised border border-white/10 text-[11px] font-mono text-ink-secondary print-badge">Docker</span>
+            <span class="px-2 py-0.5 rounded bg-surface-raised border border-white/10 text-[11px] font-mono text-ink-secondary print-badge">Kubernetes</span>
+          </div>
+        </article>
+
+        <!-- Capability 2: Test Automation & Quality Engineering -->
+        <article class="exec-panel rounded-xl p-5 flex flex-col justify-between space-y-4">
+          <div class="space-y-2.5">
+            <div class="flex items-center justify-between">
+              <h3 class="text-base font-semibold text-ink-primary print-heading">Test Automation &amp; Quality</h3>
+              <span class="text-[11px] font-mono text-accent-cyan">QA Eng</span>
+            </div>
+            <p class="text-xs sm:text-sm text-ink-secondary leading-relaxed print-muted">
+              Maintainable end-to-end UI, desktop, and workflow test automation integrated into CI to catch regressions early and accelerate releases.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-1.5 pt-1">
+            <span class="px-2 py-0.5 rounded bg-surface-raised border border-white/10 text-[11px] font-mono text-ink-secondary print-badge">Selenium</span>
+            <span class="px-2 py-0.5 rounded bg-surface-raised border border-white/10 text-[11px] font-mono text-ink-secondary print-badge">Playwright</span>
+            <span class="px-2 py-0.5 rounded bg-surface-raised border border-white/10 text-[11px] font-mono text-ink-secondary print-badge">WinAppDriver</span>
+            <span class="px-2 py-0.5 rounded bg-surface-raised border border-white/10 text-[11px] font-mono text-ink-secondary print-badge">Power Apps</span>
+            <span class="px-2 py-0.5 rounded bg-surface-raised border border-white/10 text-[11px] font-mono text-ink-secondary print-badge">UI &amp; E2E</span>
+            <span class="px-2 py-0.5 rounded bg-surface-raised border border-white/10 text-[11px] font-mono text-ink-secondary print-badge">Windows &amp; Linux</span>
+          </div>
+        </article>
+
+        <!-- Capability 3: Systems & Data Automation -->
+        <article class="exec-panel rounded-xl p-5 flex flex-col justify-between space-y-4">
+          <div class="space-y-2.5">
+            <div class="flex items-center justify-between">
+              <h3 class="text-base font-semibold text-ink-primary print-heading">Systems &amp; Data Automation</h3>
+              <span class="text-[11px] font-mono text-accent-gold">Scripting</span>
+            </div>
+            <p class="text-xs sm:text-sm text-ink-secondary leading-relaxed print-muted">
+              Practical tooling, cloud API integrations, and fast in-memory data pipelines that eliminate manual toil and reduce operational overhead.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-1.5 pt-1">
+            <span class="px-2 py-0.5 rounded bg-surface-raised border border-white/10 text-[11px] font-mono text-ink-secondary print-badge">Python</span>
+            <span class="px-2 py-0.5 rounded bg-surface-raised border border-white/10 text-[11px] font-mono text-ink-secondary print-badge">Google Drive API</span>
+            <span class="px-2 py-0.5 rounded bg-surface-raised border border-white/10 text-[11px] font-mono text-ink-secondary print-badge">OAuth 2.0</span>
+            <span class="px-2 py-0.5 rounded bg-surface-raised border border-white/10 text-[11px] font-mono text-ink-secondary print-badge">In-Memory Decrypt</span>
+            <span class="px-2 py-0.5 rounded bg-surface-raised border border-white/10 text-[11px] font-mono text-ink-secondary print-badge">pyxlsb / JSON</span>
+            <span class="px-2 py-0.5 rounded bg-surface-raised border border-white/10 text-[11px] font-mono text-ink-secondary print-badge">Bash</span>
+            <span class="px-2 py-0.5 rounded bg-surface-raised border border-white/10 text-[11px] font-mono text-ink-secondary print-badge">PowerShell</span>
+            <span class="px-2 py-0.5 rounded bg-surface-raised border border-white/10 text-[11px] font-mono text-ink-secondary print-badge">C# / VBA</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. CAREER TIMELINE & EDUCATION -->
+    <section id="experience" aria-label="Career Timeline and Education" class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+      <!-- Experience Column -->
+      <div class="lg:col-span-7 exec-panel rounded-xl p-6 space-y-5">
+        <div class="flex items-center justify-between border-b border-white/10 pb-3">
+          <h2 class="text-lg font-semibold tracking-tight text-ink-primary print-heading">Experience</h2>
+          <span class="text-xs font-mono text-ink-muted">2009 – 2024+</span>
+        </div>
+
+        <div class="space-y-5">
+          <!-- Sigma Software -->
+          <div class="relative pl-4 border-l-2 border-accent-gold space-y-1.5">
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <h3 class="text-sm sm:text-base font-semibold text-ink-primary print-heading">
+                Sigma Software — Test Automation Engineer
+              </h3>
+              <span class="text-xs font-mono text-accent-amber">2011–2024</span>
+            </div>
+            <p class="text-xs text-ink-secondary print-muted">
+              Domains: E-commerce, Real Estate, CMMS, Microsoft Power Apps
+            </p>
+            <p class="text-xs sm:text-sm text-ink-secondary leading-relaxed print-muted">
+              Designed and maintained automated UI, desktop, and workflow test suites (Selenium, Playwright, WinAppDriver) integrated into CI/CD pipelines, helping cut regression cycles from 2 weeks to 3 days and automating environment and reporting tasks.
+            </p>
+          </div>
+
+          <!-- Infostroy LTD -->
+          <div class="relative pl-4 border-l-2 border-white/20 space-y-1.5">
+            <div class="flex flex-wrap items-baseline justify-between gap-2">
+              <h3 class="text-sm sm:text-base font-semibold text-ink-primary print-heading">
+                Infostroy LTD — Test Engineer &amp; Administrator
+              </h3>
+              <span class="text-xs font-mono text-ink-secondary">2009–2010</span>
+            </div>
+            <p class="text-xs sm:text-sm text-ink-secondary leading-relaxed print-muted">
+              Provisioned and administered 20+ virtual machines and Linux/Windows test environments, automated recurring QA setup routines, and performed system, network, and hardware diagnostics.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Education & Credentials Column -->
+      <div class="lg:col-span-5 exec-panel rounded-xl p-6 space-y-5">
+        <div class="flex items-center justify-between border-b border-white/10 pb-3">
+          <h2 class="text-lg font-semibold tracking-tight text-ink-primary print-heading">Education</h2>
+          <span class="text-xs font-mono text-ink-muted">Credentials</span>
+        </div>
+
+        <div class="space-y-4">
+          <div class="p-4 rounded-lg bg-surface-raised/70 border border-white/[0.07] space-y-1">
+            <div class="flex items-center justify-between gap-2 text-xs font-mono text-accent-gold">
+              <span>DevOps Diploma</span>
+              <span>2023–2024</span>
+            </div>
+            <div class="text-sm sm:text-base font-semibold text-ink-primary print-heading">
+              Robot_Dreams
+            </div>
+            <p class="text-xs text-ink-secondary print-muted">
+              Cloud infrastructure, CI/CD automation, Infrastructure as Code, containers, and orchestration.
+            </p>
+          </div>
+
+          <div class="p-4 rounded-lg bg-surface-raised/70 border border-white/[0.07] space-y-1">
+            <div class="flex items-center justify-between gap-2 text-xs font-mono text-accent-cyan">
+              <span>Specialist Degree</span>
+              <span>2008</span>
+            </div>
+            <div class="text-sm sm:text-base font-semibold text-ink-primary print-heading">
+              Kharkiv National University of Radio Electronics
+            </div>
+            <p class="text-xs text-ink-secondary print-muted">
+              Specialist in Computer Science.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="pt-2 pb-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs font-mono text-ink-muted border-t border-white/[0.06]">
+      <div>Kostiantyn Soloviov — DevOps &amp; Test Automation Engineer</div>
+      <div class="no-print flex items-center gap-4">
+        <a href="mailto:kostya.solovyov@gmail.com" class="hover:text-ink-primary transition-colors">kostya.solovyov@gmail.com</a>
+        <a href="https://www.linkedin.com/in/kostiantyn-soloviov-b7005535/" target="_blank" rel="noopener noreferrer" class="hover:text-ink-primary transition-colors">LinkedIn</a>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const EMAIL = 'kostya.solovyov@gmail.com';
+      const toastEl = document.getElementById('toastBanner');
+      const toastTextEl = document.getElementById('toastText');
+      let hideTimer = null;
+
+      function showToast(message) {
+        if (!toastEl || !toastTextEl) return;
+        toastTextEl.textContent = message;
+        toastEl.classList.remove('hidden');
+        requestAnimationFrame(() => {
+          toastEl.classList.remove('opacity-0', 'translate-y-2');
+        });
+        clearTimeout(hideTimer);
+        hideTimer = setTimeout(() => {
+          toastEl.classList.add('opacity-0', 'translate-y-2');
+          setTimeout(() => toastEl.classList.add('hidden'), 220);
+        }, 2400);
+      }
+
+      // Copy Email with fallback for restricted/iframe environments
+      const copyBtn = document.getElementById('copyEmailBtn');
+      if (copyBtn) {
+        copyBtn.addEventListener('click', () => {
+          const tempInput = document.createElement('input');
+          tempInput.value = EMAIL;
+          tempInput.setAttribute('readonly', '');
+          tempInput.style.position = 'absolute';
+          tempInput.style.left = '-9999px';
+          document.body.appendChild(tempInput);
+          tempInput.select();
+
+          let copied = false;
+          try {
+            copied = document.execCommand('copy');
+          } catch (err) {
+            copied = false;
+          }
+          document.body.removeChild(tempInput);
+
+          if (copied) {
+            showToast('Email copied: ' + EMAIL);
+          } else if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(EMAIL)
+              .then(() => showToast('Email copied: ' + EMAIL))
+              .catch(() => showToast(EMAIL));
+          } else {
+            showToast(EMAIL);
+          }
+        });
+      }
+
+      // Download CV (PDF) -> triggers clean print/Save-as-PDF layout
+      const pdfBtn = document.getElementById('downloadPdfBtn');
+      if (pdfBtn) {
+        pdfBtn.addEventListener('click', () => {
+          showToast('Opening print-ready CV view...');
+          setTimeout(() => {
+            window.print();
+          }, 120);
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
